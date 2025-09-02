@@ -1,0 +1,3 @@
+TODO___________________2.09.2025
+[ ] Add multiple url for scrape
+[ ] 
